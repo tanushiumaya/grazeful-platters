@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" class="black-gold">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pre-order snack platters for entertaining and gifting. Based in Wattala, with delivery within a 35 km radius.">
+<title>Grazeful Platters · Wattala</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#" aria-label="Grazeful Platters home">Grazeful<span>PLATTERS</span></a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="#platters">Platters</a>
+    <a href="#order">How to order</a>
+    <button class="nav-cta" type="button" data-enquire>Plan a platter</button>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-stage">
+  <div class="intro">
+    <p class="kicker">GRAZING &amp; GIFTING</p>
+    <h1>Made to<br><em>share.</em></h1>
+    <p>Snack platters for birthdays, tea time and little get-togethers.</p>
+    <p class="service">Pre-orders only<br>Delivery up to 35 km from Wattala</p>
+    <a class="pill solid" href="#platters">Explore the platters</a>
+  </div>
+  <figure class="hero-film">
+    <video id="platter-film" muted loop playsinline preload="none" poster="film-poster.webp" aria-label="Close-up of a Grazeful birthday platter">
+      <source data-src="platter-film.mp4" type="video/mp4">
+    </video>
+    <button class="film-toggle" type="button" aria-controls="platter-film" hidden>Play video</button>
+
+    <div class="film-picker" role="group" aria-label="Choose a platter video">
+    <button type="button" aria-pressed="true" data-film="platter-film.mp4" data-poster="film-poster.webp">Birthday grazing</button>
+    <!-- <button type="button" aria-pressed="false" data-film="tea-film.mp4" data-poster="tea-poster.webp">Tea-time spread</button> -->
+    <!-- <button type="button" aria-pressed="false" data-film="sharing-film.mp4" data-poster="sharing-poster.webp">Savoury sharing</button> -->
+      <button type="button" aria-pressed="false" data-film="rose-celebration-film.mp4" data-poster="rose-celebration-poster.webp">Rose celebration</button>
+      <!-- <button type="button" aria-pressed="false" data-film="birthday-gift-film.mp4" data-poster="birthday-gift-poster.webp">Birthday gift platter</button> -->
+      <button type="button" aria-pressed="false" data-film="party-table-film.mp4" data-poster="party-table-poster.webp">Party table spread</button>
+      <button type="button" aria-pressed="false" data-film="chocolate-cake-film.mp4" data-poster="chocolate-cake-poster.webp">Chocolate celebration cake</button>
+      <button type="button" aria-pressed="false" data-film="savoury-box-film.mp4" data-poster="savoury-box-poster.webp">Savoury grazing box</button>
+      <!-- <button type="button" aria-pressed="false" data-film="cocktail-platter-film.mp4" data-poster="cocktail-platter-poster.webp">Cocktail platter</button> -->
+    </div>
+  </figure>
+  </div>
+</section>
+<section id="platters" class="catalogue">
+<div class="wrap">
+  <div class="catalogue-heading"><h2>Find your platter</h2><p>Ask about current selections, serving sizes and pricing.</p></div>
+  <div class="cards">
+    <!-- <article class="card peach"><img src="birthday.webp" alt="Chocolate birthday cake surrounded by fruit, sandwiches and savoury bites" loading="lazy"><div><h3>Birthday grazing</h3><p>Sweet and savoury bites to share at the birthday table.</p><button class="pill outline" data-enquire="Birthday grazing">Enquire about this platter</button></div></article>
+    <article class="card mint"><img src="tea.webp" alt="Tea-time platter with sandwiches, rolls and mini savoury bites" loading="lazy"><div><h3>Tea-time spread</h3><p>A grazing spread for a catch-up over a cup of tea.</p><button class="pill outline" data-enquire="Tea-time spread">Enquire about this platter</button></div></article>
+    <article class="card yellow"><img src="meeting.webp" alt="Two sharing platters with fruit, sandwiches and savoury bites" loading="lazy"><div><h3>Meeting bites</h3><p>Shareable snacks for meetings and team gatherings.</p><button class="pill outline" data-enquire="Meeting bites">Enquire about this platter</button></div></article> -->
+    <article class="card peach">
+      <img src="celebration.webp" alt="Chocolate celebration cake surrounded by savoury snacks" loading="lazy">
+      <div>
+        <h3>Celebration platter</h3>
+        <p>A chocolate cake surrounded by savoury bites to share.</p>
+        <button class="pill outline" type="button" data-enquire="Celebration platter">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card mint">
+      <img src="grazing.webp" alt="Grazing platter with grapes, orange garnishes and crackers" loading="lazy">
+      <div>
+        <h3>Sharing platter</h3>
+        <p>Fruit, crackers and savoury bites for a get-together.</p>
+        <button class="pill outline" type="button" data-enquire="Sharing platter">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card yellow">
+      <img src="gifting.webp" alt="Gift box with a chocolate brownie and savoury snacks" loading="lazy">
+      <div>
+        <h3>Sweet &amp; savoury gift box</h3>
+        <p>A chocolate brownie and savoury snacks packed into a gift box.</p>
+        <button class="pill outline" type="button" data-enquire="Sweet &amp; savoury gift box">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card peach">
+      <img src="anniversary-grazing.webp" alt="Anniversary grazing box with cake, fruit and savoury bites" loading="lazy">
+      <div>
+        <h3>Anniversary grazing</h3>
+        <p>A celebration cake, fruit, and savoury bites in a sharing box.</p>
+        <button class="pill outline" type="button" data-enquire="Anniversary grazing">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card mint">
+      <img src="fresh-fruit-boats.webp" alt="Individual fruit boats with watermelon, strawberries, grapes and almonds" loading="lazy">
+      <div>
+        <h3>Fresh fruit boats</h3>
+        <p>Individual portions of colourful fruit with almonds.</p>
+        <button class="pill outline" type="button" data-enquire="Fresh fruit boats">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card yellow">
+      <!-- <img src="sliders-and-mini-pizzas.webp" alt="Rows of sliders, mini pizzas and savoury buns" loading="lazy"> -->
+       <img src="mini-slider-cups.webp" alt="Mini sliders and savoury bites in individual cups" loading="lazy">
+      <!-- <div>
+        <h3>Sliders &amp; mini pizzas</h3>
+        <p>A sharing tray of sliders, mini pizzas, and savoury buns.</p>
+        <button class="pill outline" type="button" data-enquire="Sliders &amp; mini pizzas">Enquire about this platter</button>
+      </div> -->
+      <div>
+        <h3>Mini slider cups</h3>
+        <p>Sliders and savoury bites served in individual cups.</p>
+        <button class="pill outline" type="button" data-enquire="Mini slider cups">Enquire about this platter</button>
+      </div>
+    </article>
+    <!-- <article class="card peach">
+      <img src="anniversary-cake.webp" alt="Rose-decorated anniversary cake with cupcakes and a bouquet" loading="lazy">
+      <div>
+        <h3>Anniversary cake &amp; cupcakes</h3>
+        <p>A rose-decorated cake with matching cupcakes for an anniversary.</p>
+        <button class="pill outline" type="button" data-enquire="Anniversary cake &amp; cupcakes">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card mint">
+      <img src="blue-birthday.webp" alt="Blue birthday cake surrounded by sandwiches, pastries and mini pizzas" loading="lazy">
+      <div>
+        <h3>Blue birthday platter</h3>
+        <p>A blue birthday cake with sandwiches and savoury bites.</p>
+        <button class="pill outline" type="button" data-enquire="Blue birthday platter">Enquire about this platter</button>
+      </div>
+    </article>
+    <article class="card yellow">
+      <img src="mini-slider-cups.webp" alt="Mini sliders and savoury bites in individual cups" loading="lazy">
+      <div>
+        <h3>Mini slider cups</h3>
+        <p>Sliders and savoury bites served in individual cups.</p>
+        <button class="pill outline" type="button" data-enquire="Mini slider cups">Enquire about this platter</button>
+      </div>
+    </article> -->
+  </div>
+</div>
+</section>
+<section class="wrap gallery kitchen-feature" aria-labelledby="gallery-title">
+  <div class="gallery-heading">
+    <h2 id="gallery-title">From our<br> Grazeful<br> kitchen<br> to yours</h2>
+    <a class="pill outline" href="https://www.instagram.com/grazeful.platters.lk/">See more on Instagram</a>
+  </div>
+  <img
+  src="blue-birthday.webp"
+  alt=alt="Blue birthday cake surrounded by sandwiches, pastries and mini pizzas"
+  loading="lazy">
+  <!-- <img src="hero.webp" alt="Grazeful platter with orange garnishes, grapes, mini pizzas and mixed nuts" loading="lazy"> -->
+</section>
+<section id="order" class="wrap order">
+  <div><h2>How to order</h2><button class="pill solid" data-enquire>Start an enquiry</button></div>
+  <ol><li><strong>Choose a platter</strong><span>Pick a style that suits your occasion.</span></li><li><strong>Share your event details</strong><span>Send your date, guest count and area on WhatsApp.</span></li><li><strong>Confirm the details</strong><span>Confirm availability, pricing and delivery for your address. All platters are prepared by pre-order.</span></li></ol>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Grazeful Platters home">
+      Grazeful<span>PLATTERS</span>
+    </a>
+
+    
+
+  <div class="footer-details">
+  <div class="footer-location">
+    <strong>Based in</strong>
+    <p>Hunupitiya, Wattala</p>
+  </div>
+
+  <div class="footer-contact" role="group" aria-labelledby="footer-contact-label">
+    <strong id="footer-contact-label">Contact us</strong>
+    <div class="footer-contact-links">
+      <a href="tel:+94710416699">Call us</a>
+      <a href="https://wa.me/94710416699">WhatsApp</a>
+      <a href="https://www.instagram.com/grazeful.platters.lk/">Instagram</a>
+      <a href="https://www.facebook.com/GrazefulPlatters/">Facebook</a>
+    </div>
+  </div>
+</div>
+
+    <small>Website designed and developed by Teshhub Technologies. © 2026. All rights reserved.</small>
+  </div>
+</footer>
+<dialog id="enquiry" aria-labelledby="dialog-title">
+  <form id="enquiry-form">
+    <button type="button" class="close" aria-label="Close enquiry">×</button>
+    <h2 id="dialog-title">Plan your platter</h2>
+    <p>Share your event details to prepare a WhatsApp message.</p>
+    <label>Platter<select name="platter"><option>Help me choose</option><option>Birthday grazing</option><option>Tea-time spread</option><option>Meeting bites</option><option>Celebration platter</option><option>Sharing platter</option><option>Sweet &amp; savoury gift box</option><option>Anniversary grazing</option><option>Fresh fruit boats</option><option>Sliders &amp; mini pizzas</option><option>Anniversary cake &amp; cupcakes</option><option>Blue birthday platter</option><option>Mini slider cups</option></select></label>
+    <div class="fields"><label>Event date<input name="date" type="date" required></label><label>Guests<input name="guests" type="number" min="1" step="1" placeholder="12" required></label></div>
+    <label>Delivery area<input name="area" maxlength="120" placeholder="e.g. Wattala" required></label>
+    <button class="pill solid" type="submit">Continue to WhatsApp</button>
+  </form>
+</dialog>
+</body>
+</html>
