@@ -743,3 +743,40 @@ footer .wrap > small {
   flex: 0 0 44px;
   width: 44px;
 }
+.hero {
+  position: relative;
+}
+
+.hero-snow {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.hero-snow span {
+  position: absolute;
+  top: -18px;
+  left: var(--x);
+  color: #fff4dd;
+  font-family: "Segoe UI Symbol", sans-serif;
+  font-size: var(--size);
+  line-height: 1;
+  opacity: 0.65;
+  animation: grazeful-snow var(--duration) linear var(--delay) infinite;
+}
+
+@keyframes grazeful-snow {
+  to {
+    top: 100%;
+    transform: translateX(24px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-snow {
+    display: none;
+  }
+}
